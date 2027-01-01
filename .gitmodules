@@ -1,0 +1,4 @@
+[submodule "themes/meow"]
+	path = themes/meow
+	url = https://github.com/chanwj/hexo-theme-meow.git
+	branch = main

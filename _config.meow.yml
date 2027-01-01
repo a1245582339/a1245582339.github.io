@@ -1,0 +1,327 @@
+# ----------------------------------------------------------------------------------------
+#                             MEOW THEME CONFIGURATION
+#                  Upstream: https://github.com/chanwj/hexo-theme-meow
+#                  Docs:     https://meow.jumaoo.top/posts/38ece08b/
+# ----------------------------------------------------------------------------------------
+
+# Website Info
+info:
+  favicon: assets/images/Hexo-Theme-MEOW.ico
+  logo: assets/images/Hexo-Theme-MEOW.png
+  avatar: https://avatars.githubusercontent.com/u/30924179?v=4
+  start_date: 2027-01-01 20:53:00
+
+# Theme Color & Mode
+color:
+  light:
+    theme_color: '#FFB347'
+  dark:
+    theme_color: '#88C0ED'
+  mode:
+    default: light
+
+# Global Configuration
+global:
+  icon:
+    type: uc
+  selectable: true
+  onblur_title: "记得回来看看～✧(´▽`ʃ♡ƪ)"
+  mouse_click_style: false
+
+# Font Customization
+font:
+  custom: true
+  default_font_link: assets/fonts/vivoSans-Regular/result.css
+  default_font_family: "'vivo Sans', 'PingFang SC', 'Microsoft YaHei', Sans-serif, Serif"
+  title_font_link:
+  title_font_family: "'vivo Sans', 'PingFang SC', 'Microsoft YaHei', Sans-serif, Serif"
+  code_font_link: assets/fonts/SFMonoRegular/result.css
+  code_font_family: "'SF Mono', 'vivo Sans', 'PingFang SC', 'Microsoft YaHei', Courier, Consolas, Sans-serif"
+
+# Navigation Bar
+menu:
+  articles || uc-article:
+    archives: /archives || uc-archive
+    categories: /categories || uc-category
+    tags: /tags || uc-tag
+  about: /about || uc-about
+
+# Navigation Bar Configuration
+menu_options:
+  font_color:
+    light: '#4b4b4b'
+    dark: '#bebec6'
+
+# Search Function
+search:
+  enable: true
+  type: local
+  local:
+    top_n_per_article: 1
+    preload: false
+
+# Banner Configuration
+banner:
+  image:
+    light: assets/images/wallhaven-5yl597.webp
+    dark: assets/images/wallhaven-e7zogk.webp
+    is_fixed: true
+    position: center top
+    repeat: no-repeat
+  avatar:
+    type: author
+    shape: 2
+    border: true
+  title:
+    enable: true
+    text: 「 Zhipeng 的博客 」
+  subtitle:
+    enable: true
+    text:
+      - "记录思考、技术与生活"
+      - "Built with Hexo & Meow Theme"
+    effect: true
+    type_speed: 100
+    back_speed: 80
+    start_delay: 400
+    back_delay: 1800
+    loop: true
+    smart_backspace: true
+    fade_out: false
+    shuffle: false
+  title_color:
+    light: '#fff'
+    dark: '#e0e0e0'
+
+# Sidebar At Homepage
+sidebar:
+  enable: true
+  position: left
+  show_on_small_screen: true
+  info:
+    enable: true
+    type: author
+    status:
+      emoji: 🐱
+      desc: 在线创作中
+    link: /about
+    desc: 你好，我是 Zhipeng，欢迎来到我的个人博客。
+    statistic: true
+    social:
+      enable: true
+      list:
+        github: brand-github || https://github.com/a1245582339
+  announcement: 欢迎来到我的博客！本站基于 Hexo 与 Meow 主题搭建，托管于 GitHub Pages。
+  links:
+    enable: false
+    title: 常用链接
+    list:
+      📦 Meow Theme: https://github.com/chanwj/hexo-theme-meow
+  categories:
+    enable: true
+    depth: 2
+    height:
+  tags:
+    enable: true
+    height:
+  recent_comments:
+    enable: false
+    count: 10
+    loop_time: 8s
+
+# Floating Toolbar
+toolbar:
+  enable: true
+  setting_enable: true
+  color_mode: true
+  font_size_setting: true
+  share: true
+
+# Homepage Customization
+home:
+  cover_position: top
+
+# Archive Customization
+archive:
+  icon: assets/images/Hexo-Theme-MEOW.png
+  thumbnail: true
+
+# Category Customization
+category:
+  depth: 0
+  fold: false
+
+# Tags Customization
+tag:
+  style: 1
+  show_count: true
+  color: true
+  start_color: '#D3D3D3'
+  end_color: '#FFB347'
+
+# Posts Customization
+post:
+  excerpt_length: 200
+  wordcount: true
+  min2read:
+    enable: true
+    cn: 350
+    en: 200
+  view: false
+  font_size: 17px
+  font_size_small: 15px
+  indent: false
+  toc:
+    enable: true
+    show: true
+    number: false
+    max_depth: 3
+    max_items: Infinity
+  reward:
+    enable: false
+    outer_text:
+    inner_text:
+    reward_list:
+      enable: false
+      link:
+  copyright:
+    enable: true
+    type: 1
+    license: CC BY-NC-SA 4.0
+    license_link: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_desc: '署名-非商业性使用-相同方式共享'
+    custom_text: 仅限阅读，请勿转载或二次分发。
+  tail_tags: true
+  cover: true
+  navigator: true
+  progress_bar: true
+
+# Image Configuration
+image:
+  image_caption: false
+  loding_image: assets/images/Meow-Loading.webp
+  rounded_corners: true
+
+# Code Block
+code:
+  func: true
+  copy_with_text: false
+  max_height: 22em
+  theme:
+    light: solar-flare-light
+    dark: tomorrow-night
+
+# Markdown Style
+markdown:
+  hr_icon: 🐈
+
+# Page View Counting
+page_view:
+  enable: false
+  url: https://events.vercount.one/js
+  site_pv: true
+  site_uv: true
+  page_pv: true
+
+# Footer Customization
+footer:
+  icon: 💗
+  author_link: https://github.com/a1245582339
+  runtime: true
+  statistic: true
+  register_info:
+    enable: false
+    record_info:
+    query_url:
+
+# Reward Customization
+reward:
+  qrcode: false
+  link: false
+
+# Share Customization
+share:
+  notify: false
+  share_text: '🐱Share From Zhipeng Blog'
+
+# Essay Page
+essay:
+  desc:
+  type: local
+  artitalk:
+    app_id:
+    app_key:
+    server_url:
+    lang: zh
+    page_size: 5
+    avatar_pla:
+    emoji:
+    comment: 0
+  local:
+    avatar_shape: 2
+    max_num: 30
+
+# Friend Link Page
+friends:
+  desc:
+
+# Fiction Module
+fiction:
+  attribute:
+    card_title: 作品信息
+    addition_title: 阅读提示
+    type: 类型
+    fandom: 原作
+    relationship: 关系
+    character: 角色
+    rating: 分级
+    warning: 预警
+    status: 状态
+  rating:
+    0: 全年龄向
+    1: 青少年向
+    2: 成人向
+    3: 限制级
+  status:
+    Y: 已完结
+    N: 连载中...
+
+# Comment Module
+comment:
+  enable: false
+  display: true
+  type: waline
+  lazyload: true
+  waline:
+    server_url:
+    lang: zh-CN
+    emoji:
+    reaction:
+    option:
+
+# Album Module
+album:
+  local: false
+
+# Music Player Module
+music:
+  enable: false
+  autoplay: false
+  loop: all
+  order: list
+  volume: 0.7
+  lyric: true
+  meting:
+    api:
+    server:
+    type:
+    id:
+
+# CDN Configuration
+cdn:
+  enable: false
+  provider: jsdelivr
+  custom:
+
+# Whether to enable in-built 404 page
+error_page: true
